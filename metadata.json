@@ -1,0 +1,7 @@
+{
+  "name": "Catatan Keuangan",
+  "description": "Aplikasi pencatat keuangan pribadi dengan analisis dan grafik bulanan interaktif",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
